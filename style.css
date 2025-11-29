@@ -118,10 +118,6 @@ section {
   border-radius: 10px;
 }
 
-.right h4 {
-  cursor: pointer;
-}
-
 .right i {
   font-size: 24px;
   color: gainsboro;
@@ -138,10 +134,20 @@ section {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  width: 50px;
+  cursor: pointer;
 }
 
+.right > div h4 {
+  pointer-events: none;
+}
+.right > div h6 {
+  pointer-events: none;
+}
 
-
-.like-icon i.love{
+.right .like-icon i {
+  color: gainsboro;
+}
+.right .like-icon i.love {
   color: red;
 }
